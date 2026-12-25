@@ -24,3 +24,5 @@ jobs:
 
       - name: Show success message
         run: echo "Pipeline completed successfully!"
+       - name: Show success message
+        run: echo "Pipeline completed successfully!"
